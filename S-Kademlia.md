@@ -10,7 +10,7 @@
 # What
 
  - DHT（Distributed Hash Table）
-    - ![DHT](../../blob/master/images/s-kademlia/840px-DHT_en.svg.png?raw=true)
+    - ![840px-DHT_en.svg.png-41.8kB][1]
  - Kademlia
     - DHT implementation at 2002   
  - S/Kademlia
@@ -26,23 +26,19 @@
 
 # DHT
 DHT is Distributed Consistent Hash Table actually
-
-![](../../blob/master/images/s-kademlia/hash-1.png?raw=true)
+![hash-1.png-121.5kB][2]
 
 # DHT
 Find Node
-
-![](../../blob/master/images/s-kademlia/hash-2.png?raw=true) 
+![hash-2.png-145.4kB][3] 
 
 # DHT
 When Node fails
-
-![](../../blob/master/images/s-kademlia/hash-3.png?raw=true) 
+![hash-3.png-128.2kB][4]
 
 # DHT
 Sibling Nodes Take Over
-
-![](../../blob/master/images/s-kademlia/hash-4.png?raw=true) 
+![hash-4.png-120.6kB][5]
 
 # Kademlia
 
@@ -124,10 +120,18 @@ Make Spreading Bad Route Influencing Little:
     - Sign by CA 
     - Bootstrap
 - Crypto Puzzle Signature
-    - ![](../../blob/master/images/s-kademlia/NodeId-gen.png?raw=true)
+    - ![NodeId-gen.png-178.8kB][6]
     
 # Routing Table Maintenance
 
 - Kademlia can learn about the existence of new nodes from incoming RPCs
 - Valid sender addresses are only added to a bucket if the nodeId prefix differs in an appropriate amount of bits   (for example > 32). This is necessary because an attacker can easily generate nodeIds that share a prefix with the victims nodeId and flood his buckets
 - If a message contains more information about other nodes, then each of them can be added by invoking a ping RPC on them.
+
+
+  [1]: http://static.zybuluo.com/auxten/wwts7f9jfd79bsuortn8lkvu/840px-DHT_en.svg.png
+  [2]: http://static.zybuluo.com/auxten/qd14j6hlmdfl9vezpn6wj0zw/hash-1.png
+  [3]: http://static.zybuluo.com/auxten/4iewiq1va5np1qjl9k9clctg/hash-2.png
+  [4]: http://static.zybuluo.com/auxten/nfq1w62el5ke1y5aubiekacm/hash-3.png
+  [5]: http://static.zybuluo.com/auxten/t3lwgtyc5o1joa9uwd8gvks0/hash-4.png
+  [6]: http://static.zybuluo.com/auxten/e7yeui9ulby635szyy7x116b/NodeId-gen.png
