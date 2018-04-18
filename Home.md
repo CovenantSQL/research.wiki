@@ -1,6 +1,6 @@
 ## P2P technology
 
-- S/kademlia
+- [S/Kademlia](https://github.com/thunderdb/research/wiki/S-Kademlia)
 
 ## Consensus
 
