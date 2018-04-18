@@ -7,11 +7,10 @@
 - Kademlia
 - S/Kademlia
 
-
 # What
 
  - DHT（Distributed Hash Table）
-    - ![DHT](./840px-DHT_en.svg.png)
+    - ![DHT](../../blob/master/images/s-kademlia/840px-DHT_en.svg.png?raw=true)
  - Kademlia
     - DHT implementation at 2002   
  - S/Kademlia
@@ -28,22 +27,22 @@
 # DHT
 DHT is Distributed Consistent Hash Table actually
 
-![](hash-1.png)
+![](../../blob/master/images/s-kademlia/hash-1.png?raw=true)
 
 # DHT
 Find Node
 
-![](hash-2.png) 
+![](../../blob/master/images/s-kademlia/hash-2.png?raw=true) 
 
 # DHT
 When Node fails
 
-![](hash-3.png) 
+![](../../blob/master/images/s-kademlia/hash-3.png?raw=true) 
 
 # DHT
 Sibling Nodes Take Over
 
-![](hash-4.png) 
+![](../../blob/master/images/s-kademlia/hash-4.png?raw=true) 
 
 # Kademlia
 
@@ -125,7 +124,7 @@ Make Spreading Bad Route Influencing Little:
     - Sign by CA 
     - Bootstrap
 - Crypto Puzzle Signature
-    - ![](./NodeId-gen.png){height=500px}
+    - ![](../../blob/master/images/s-kademlia/NodeId-gen.png?raw=true)
     
 # Routing Table Maintenance
 
