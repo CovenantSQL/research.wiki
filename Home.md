@@ -1,9 +1,9 @@
-# P2P technology
+## P2P technology
 
 - S/kademlia
 
-# Consensus
+## Consensus
 
-# Zero-Knowledge Proof
+## Zero-Knowledge Proof
 
 - zk-SNARKS
