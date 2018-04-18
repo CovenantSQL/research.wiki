@@ -6,4 +6,4 @@
 
 ## Zero-Knowledge Proof
 
-- zk-SNARKS
+- [zk-SNARKS](https://github.com/thunderdb/research/wiki/zk-SNARKS)
