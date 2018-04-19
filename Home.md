@@ -4,6 +4,8 @@
 
 ## Consensus
 
+- [BFT-DPOS](https://github.com/thunderdb/research/wiki/BFT-DPOS)
+
 ## Zero-Knowledge Proof
 
 - [zk-SNARKS](https://github.com/thunderdb/research/wiki/zk-SNARKS)
