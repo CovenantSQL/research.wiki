@@ -45,7 +45,7 @@ Assume that our homomorphic encryption is the mapping $E(x) = x \cdot g$ for a g
 
 Suppose Alice wants to prove Bob she knows $c_1, c_2, c_3 \in \mathbb{F}_p$ such that $(c_1 \cdot c_2) \cdot (c_1 + c_3) = 7$
 
-![](./img/CircuitDrawing.png){width=270px}
+![](./img/zk-SNARKS/CircuitDrawing.png){width=270px}
 
 - Present the expression computed from $c_1, c_2, c_3$ as an *arithmetic circuit*:
     - When the same outgoing wire goes into more than one gate, we still think of it as one wire - like $w_1$ in the example
