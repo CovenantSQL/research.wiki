@@ -91,6 +91,9 @@ end
 
 # Last Irreversible Block
 
+- Defines longest chain
+- Confirmation of irreversibility
+
 ![](./img/BFT-DPOS/Last-Irreversible-Block.png)
 
 ---
@@ -98,6 +101,9 @@ end
 # Transaction as Proof of Stake (TaPoS)
 
 The EOS.IO software requires every transaction to include part of the hash of a recent block header.
+
+- Prevents replay of a transaction on different forks
+- Signals the network that a particular user and their stake are on a specific fork
 
 ---
 
