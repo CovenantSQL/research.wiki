@@ -4,7 +4,7 @@
 
 ## Consensus
 
-- [BFT-DPOS](https://github.com/thunderdb/research/wiki/BFT-DPOS)
+- [BFT-DPoS](https://github.com/thunderdb/research/wiki/BFT-DPoS)
 
 ## Zero-Knowledge Proof
 
