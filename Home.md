@@ -1,4 +1,4 @@
-## P2P technology
+## P2P Technology
 
 - [S/Kademlia](https://github.com/thunderdb/research/wiki/Secure-Kademlia)
 
