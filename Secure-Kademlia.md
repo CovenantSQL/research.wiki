@@ -1,4 +1,4 @@
-## S/Kademlia
+## Author
 - [auxten](pengcheng.wang@thunderdb.io), ThunderDB
 - April, 2018"
 
