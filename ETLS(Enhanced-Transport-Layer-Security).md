@@ -4,8 +4,8 @@
 
 ETLS(Enhanced Transport Layer Security) is the Transport Layer Security of ThunderDB.
 
-* API Doc: https://godoc.org/github.com/thunderdb/ThunderDB/crypto/etls
-* Codes: https://github.com/thunderdb/ThunderDB/tree/develop/crypto/etls
+* [API Docs](https://godoc.org/github.com/thunderdb/ThunderDB/crypto/etls)
+* [Codes](https://github.com/thunderdb/ThunderDB/tree/develop/crypto/etls)
 
 ## RPC Signature Features
 - Use Elliptic Curve Secp256k1 for Asymmetric Encryption
@@ -30,6 +30,7 @@ OutBytes := IV + newPubKey + AES-256-CBC(encKey, PaddedIn) + HMAC-SHA-256(HMACKe
 ```
 
 ## Key Management RPC Sequence
+Key Management RPC Sequence Explaination in a Chart:
 ![Key Management RPC Sequence][1]
 
 ----------
