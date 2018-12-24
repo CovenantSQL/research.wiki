@@ -1,8 +1,8 @@
 ## Author
-- [auxten](pengcheng.wang@thunderdb.io), ThunderDB
+- [auxten](pengcheng.wang@thunderdb.io), CovenantSQL
 - May, 2018"
 
-ETLS(Enhanced Transport Layer Security) is the Transport Layer Security of ThunderDB.
+ETLS(Enhanced Transport Layer Security) is the Transport Layer Security of CovenantSQL.
 
 * [API Docs](https://godoc.org/github.com/thunderdb/ThunderDB/crypto/etls)
 * [Codes](https://github.com/thunderdb/ThunderDB/tree/develop/crypto/etls)
@@ -34,7 +34,7 @@ Key Management RPC Sequence Explaination in a Chart:
 ![Key Management RPC Sequence][1]
 
 ----------
-ThunderDB Authors [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
+CovenantSQL Authors [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 
 
   [1]: http://static.zybuluo.com/auxten/kj88wf6xpj99jsbsy9ibky7p/image_1cfihnmuo19aosv32o61hn31k80g.png
